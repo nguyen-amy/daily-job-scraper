@@ -255,6 +255,16 @@
       "title": "Applied AI Engineer, Apple Ads\nMachine Learning and AI\nOct 26, 2026\nLocation\nAustin\nActions",
       "url": "https://jobs.apple.com/en-us/details/200691639-0157/applied-ai-engineer-apple-ads?team=MLAI"
     },
+    "apple_applied_ai_engineer_health": {
+      "first_seen": "2026-12-19T04:30:33.515887",
+      "title": "Applied AI Engineer - Health",
+      "url": "https://jobs.apple.com/en-us/details/200701684-0836/applied-ai-engineer-health?team=HRDWR"
+    },
+    "apple_applied_ai_engineer_health_hardware_dec_19_2026_location_cup": {
+      "first_seen": "2026-12-19T04:30:33.515877",
+      "title": "Applied AI Engineer - Health\nHardware\nDec 19, 2026\nLocation\nCupertino\nActions",
+      "url": "https://jobs.apple.com/en-us/details/200701684-0836/applied-ai-engineer-health?team=HRDWR"
+    },
     "apple_applied_ai_engineer_icloud_data": {
       "first_seen": "2026-08-13T02:15:24.339669",
       "title": "Applied AI Engineer - iCloud Data",
@@ -445,6 +455,16 @@
       "title": "Data Engineer, iOS \u2014 Health Technologies\nHardware\nJul 10, 2026\nLocation\nSan Diego\nActions",
       "url": "https://jobs.apple.com/en-us/details/200670698-3543/data-engineer-ios-health-technologies?team=HRDWR"
     },
+    "apple_data_engineering_lead_video_engineering": {
+      "first_seen": "2026-12-19T04:30:33.515901",
+      "title": "Data Engineering Lead \u2014 Video Engineering",
+      "url": "https://jobs.apple.com/en-us/details/200701796-0836/data-engineering-lead-video-engineering?team=HRDWR"
+    },
+    "apple_data_engineering_lead_video_engineering_hardware_dec_19_2026": {
+      "first_seen": "2026-12-19T04:30:33.515897",
+      "title": "Data Engineering Lead \u2014 Video Engineering\nHardware\nDec 19, 2026\nLocation\nCupertino\nActions",
+      "url": "https://jobs.apple.com/en-us/details/200701796-0836/data-engineering-lead-video-engineering?team=HRDWR"
+    },
     "apple_data_engineering_manager_finance_data_ai_foundation": {
       "first_seen": "2026-10-13T13:51:44.827863",
       "title": "Data Engineering Manager, Finance Data & AI Foundation",
@@ -489,6 +509,16 @@
       "first_seen": "2026-09-11T20:42:59.359766",
       "title": "Data Scientist, Apple Pay\nMachine Learning and AI\nSep 11, 2026\nLocation\nCupertino\nActions",
       "url": "https://jobs.apple.com/en-us/details/200683123-0836/data-scientist-apple-pay?team=MLAI"
+    },
+    "apple_data_scientist_apple_wallet_analytics": {
+      "first_seen": "2026-12-19T04:30:33.515869",
+      "title": "Data Scientist, Apple Wallet Analytics",
+      "url": "https://jobs.apple.com/en-us/details/200701448-0836/data-scientist-apple-wallet-analytics?team=MLAI"
+    },
+    "apple_data_scientist_apple_wallet_analytics_machine_learning_and_a": {
+      "first_seen": "2026-12-19T04:30:33.515854",
+      "title": "Data Scientist, Apple Wallet Analytics\nMachine Learning and AI\nDec 19, 2026\nLocation\nCupertino\nActions",
+      "url": "https://jobs.apple.com/en-us/details/200701448-0836/data-scientist-apple-wallet-analytics?team=MLAI"
     },
     "apple_data_scientist_audio_telemetry_intelligence": {
       "first_seen": "2026-09-22T21:02:51.837394",
@@ -1880,6 +1910,11 @@
       "title": "ShareApplied AI Engineer, Apple Ads 200691639-0836",
       "url": "https://jobs.apple.com/en-us/search?location=united-states-USA"
     },
+    "apple_shareapplied_ai_engineer_health_200701684_0836": {
+      "first_seen": "2026-12-19T04:30:33.515892",
+      "title": "ShareApplied AI Engineer - Health 200701684-0836",
+      "url": "https://jobs.apple.com/en-us/search?location=united-states-USA"
+    },
     "apple_shareapplied_ai_engineer_icloud_data_200677759_0836": {
       "first_seen": "2026-08-13T02:15:24.339673",
       "title": "ShareApplied AI Engineer - iCloud Data 200677759-0836",
@@ -2030,6 +2065,16 @@
       "title": "ShareData Engineer, iOS \u2014 Health Technologies 200670698-3956",
       "url": "https://jobs.apple.com/en-us/search?location=united-states-USA"
     },
+    "apple_sharedata_engineering_lead_video_engineering_200701796_0836": {
+      "first_seen": "2026-12-19T04:30:33.515906",
+      "title": "ShareData Engineering Lead  \u2014 Video Engineering 200701796-0836",
+      "url": "https://jobs.apple.com/en-us/search?location=united-states-USA"
+    },
+    "apple_sharedata_engineering_lead_video_engineering_200701796_3956": {
+      "first_seen": "2026-12-19T04:30:33.515912",
+      "title": "ShareData Engineering Lead  \u2014 Video Engineering 200701796-3956",
+      "url": "https://jobs.apple.com/en-us/search?location=united-states-USA"
+    },
     "apple_sharedata_engineering_manager_finance_data_ai_foundation_200": {
       "first_seen": "2026-10-13T13:51:44.827868",
       "title": "ShareData Engineering Manager, Finance Data & AI Foundation 200682401-0157",
@@ -2088,6 +2133,11 @@
     "apple_sharedata_scientist_apple_pay_200690854_0836": {
       "first_seen": "2026-10-22T03:57:06.742437",
       "title": "ShareData Scientist, Apple Pay 200690854-0836",
+      "url": "https://jobs.apple.com/en-us/search?location=united-states-USA"
+    },
+    "apple_sharedata_scientist_apple_wallet_analytics_200701448_0836": {
+      "first_seen": "2026-12-19T04:30:33.515873",
+      "title": "ShareData Scientist,  Apple Wallet  Analytics 200701448-0836",
       "url": "https://jobs.apple.com/en-us/search?location=united-states-USA"
     },
     "apple_sharedata_scientist_audio_telemetry_intelligence_200652696_3": {
@@ -3837,6 +3887,11 @@
       "first_seen": "2026-11-19T00:02:55.964524",
       "title": "Contract Student Worker - Data Scientist (20 hrs wk)",
       "url": "https://jobs.lever.co/zoox/c6d372ce-1203-4d34-bd3e-f637e7d23483"
+    },
+    "cfa4b2c7-0364-48a8-9c00-afc7ded98daf": {
+      "first_seen": "2026-12-19T04:30:34.023176",
+      "title": "Senior Operational Safety Data Engineer",
+      "url": "https://jobs.lever.co/zoox/cfa4b2c7-0364-48a8-9c00-afc7ded98daf"
     },
     "d6748d5e-b0ee-424b-b303-c5688713662a": {
       "first_seen": "2026-10-15T17:38:19.078788",
